@@ -37,7 +37,7 @@
 > - Reset current branch to this commit : 
 > - Reverse commit :
 ---
-## 上面圖示功能
+## [上排圖示功能](https://github.com/Frank0321/GitHubTest/wiki/sourcetree-%E4%B8%8A%E6%8E%92%E5%9C%96%E7%A4%BA%E5%8A%9F%E8%83%BD)
 
 ## 左側功能
 ![image](https://github.com/Frank0321/GitHubTest/blob/master/sourcetree_png/%E5%B7%A6%E5%81%B4%E5%8A%9F%E8%83%BD.png)
