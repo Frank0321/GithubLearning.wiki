@@ -1,0 +1,11 @@
+![image](https://github.com/Frank0321/GitHubTest/blob/master/sourcetree_png/%E4%B8%8A%E9%9D%A2%E5%9C%96%E7%A4%BA%E5%8A%9F%E8%83%BD.png)
+- Commit : 
+- Pull : 從 Github 上拉下來，並 commit
+- Push : 推上 GitHub
+- Fetch : 從 Github 上拉下來，有差異會需要處理 
+- Branch : 要先點選到預計要切出的分支，通常為 master ，在 branch
+- Merge :
+- Fetch 與 Pull 的差別 : 
+- - Pull 會直接將此分支與 GitHub 上 Merge 到當前的分支。
+- - Fetch 會直接將此分支與 GitHub 上 進行比較。 
+---
